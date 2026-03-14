@@ -49,6 +49,9 @@ screens/
 services/
 navigation/
 
+## Link do video do Youtube
+https://youtu.be/l6HJvo9VOlI?feature=shared
+
 
 ## Autor
 
